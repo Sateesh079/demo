@@ -3,6 +3,7 @@ package com.example.demo.controller;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.time.LocalDateTime;
 import java.util.*;
 
 @RestController
@@ -21,6 +22,11 @@ public class DemoController {
         response.put("timestamp", new Date());
 
         return ResponseEntity.ok(response);
+    }
+
+    @GetMapping("/test")
+    public ResponseEntity<String> test() {
+        return ResponseEntity.ok(LocalDateTime.now().toString());
     }
 
     /**
