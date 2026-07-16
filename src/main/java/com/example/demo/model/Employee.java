@@ -27,7 +27,6 @@ public class Employee {
     public String toString() {
         return "Employee{" +
                 "name='" + name + '\'' +
-                ", userId=" + userId +
                 ", role='" + role + '\'' +
                 ", salary=" + salary +
                 '}';
