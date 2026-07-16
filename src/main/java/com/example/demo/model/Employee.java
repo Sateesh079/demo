@@ -23,6 +23,16 @@ public class Employee {
         this.name = name;
     }
 
+    @Override
+    public String toString() {
+        return "Employee{" +
+                "name='" + name + '\'' +
+                ", userId=" + userId +
+                ", role='" + role + '\'' +
+                ", salary=" + salary +
+                '}';
+    }
+
     public String getRole() {
         return role;
     }
@@ -38,4 +48,6 @@ public class Employee {
     public void setSalary(double salary) {
         this.salary = salary;
     }
+
+
 }
